@@ -1,0 +1,238 @@
+:root {
+  --color-primario: #241468;
+  --color-primario-oscuro: #150b42;
+  --color-acento-azul: #2536b8;
+  --color-amarillo: #ffc400;
+  --color-fondo: #f5f6fa;
+  --color-superficie: #ffffff;
+  --color-superficie-alt: #eef0f7;
+  --color-texto: #181924;
+  --color-texto-suave: #4a5066;
+  --color-borde: #d9deec;
+}
+
+body.tema-oscuro {
+  --color-primario: #2b1d73;
+  --color-primario-oscuro: #0e101a;
+  --color-acento-azul: #5c7cfa;
+  --color-amarillo: #ffd43b;
+  --color-fondo: #11131d;
+  --color-superficie: #191d2e;
+  --color-superficie-alt: #22273d;
+  --color-texto: #f4f6fc;
+  --color-texto-suave: #c2c8de;
+  --color-borde: #2f3652;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  margin: 0;
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+h1, h2, h3, h4, h5, h6, .marca-titulo {
+  font-family: "Fraunces", serif;
+  color: inherit;
+}
+
+.topbar-aviso {
+  background-color: var(--color-primario-oscuro);
+  color: #ffffff;
+  font-size: 0.85rem;
+}
+
+/* Barra de navegación: siempre legible en claro y oscuro */
+.navbar-viaje {
+  background-color: var(--color-primario) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.navbar-viaje .navbar-brand,
+.navbar-viaje .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+}
+
+.navbar-viaje .nav-link:hover,
+.navbar-viaje .nav-link.active {
+  color: var(--color-amarillo) !important;
+  font-weight: 700;
+}
+
+.navbar-viaje .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.hero-portal {
+  background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-primario-oscuro) 100%);
+  color: #ffffff;
+  padding: 2.75rem 0 5.5rem;
+}
+
+.panel-buscador {
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+  border-radius: 20px;
+  box-shadow: 0 16px 40px rgba(14, 16, 26, 0.16);
+  border: 1px solid var(--color-borde);
+  margin-top: -3.75rem;
+  position: relative;
+  z-index: 10;
+}
+
+.pestana-modo {
+  border: none;
+  background: transparent;
+  color: var(--color-texto-suave);
+  font-weight: 600;
+  padding: 0.65rem 1.1rem;
+  border-bottom: 3px solid transparent;
+}
+
+.pestana-modo:hover {
+  color: var(--color-texto);
+}
+
+.pestana-modo.active {
+  color: var(--color-acento-azul);
+  border-bottom-color: var(--color-acento-azul);
+}
+
+.btn-accion-viaje {
+  background-color: var(--color-acento-azul);
+  border-color: var(--color-acento-azul);
+  color: #ffffff !important;
+  font-weight: 700;
+  border-radius: 999px;
+}
+
+.btn-accion-viaje:hover {
+  background-color: #1b288c;
+  border-color: #1b288c;
+  color: #ffffff !important;
+}
+
+.banner-destacado {
+  background: linear-gradient(90deg, var(--color-primario-oscuro) 0%, #2c177d 55%, var(--color-acento-azul) 100%);
+  color: #ffffff;
+  border-radius: 18px;
+}
+
+.etiqueta-amarilla {
+  background-color: var(--color-amarillo);
+  color: #181924 !important;
+  font-weight: 800;
+  border-radius: 10px;
+  padding: 0.45rem 0.75rem;
+  display: inline-block;
+}
+
+.tarjeta-portal,
+.tarjeta-superficie {
+  background-color: var(--color-superficie) !important;
+  border: 1px solid var(--color-borde) !important;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(14, 16, 26, 0.06);
+  color: var(--color-texto) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-portal:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(14, 16, 26, 0.12);
+}
+
+.badge-oferta {
+  background-color: var(--color-amarillo);
+  color: #181924 !important;
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.franja-app-promo {
+  background: linear-gradient(90deg, var(--color-primario-oscuro), #311a8a);
+  color: #ffffff;
+  border-radius: 20px;
+}
+
+.texto-suave {
+  color: var(--color-texto-suave) !important;
+}
+
+.carrusel-portal-img {
+  height: 360px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.pie-portal {
+  background-color: var(--color-primario-oscuro);
+  color: #e6e9f5;
+}
+
+/* Formularios, acordeones, modales y botones en modo oscuro */
+body.tema-oscuro .form-control,
+body.tema-oscuro .form-select {
+  background-color: var(--color-superficie-alt);
+  color: var(--color-texto);
+  border-color: var(--color-borde);
+}
+
+body.tema-oscuro .form-control::placeholder {
+  color: var(--color-texto-suave);
+}
+
+body.tema-oscuro .accordion-item {
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+  border-color: var(--color-borde);
+}
+
+body.tema-oscuro .accordion-button {
+  background-color: var(--color-superficie-alt);
+  color: var(--color-texto);
+}
+
+body.tema-oscuro .accordion-button:not(.collapsed) {
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+
+body.tema-oscuro .btn-outline-secondary,
+body.tema-oscuro .btn-outline-primary,
+body.tema-oscuro .btn-outline-success {
+  color: var(--color-texto);
+  border-color: var(--color-borde);
+}
+
+body.tema-oscuro .btn-outline-secondary:hover,
+body.tema-oscuro .btn-outline-primary:hover,
+body.tema-oscuro .btn-outline-success:hover {
+  background-color: var(--color-superficie-alt);
+  color: var(--color-amarillo);
+}
+
+body.tema-oscuro .btn-close {
+  filter: invert(1);
+}
+
+@media (max-width: 767.98px) {
+  .carrusel-portal-img {
+    height: 220px;
+  }
+
+  .panel-buscador {
+    margin-top: -2.5rem;
+    border-radius: 14px;
+  }
+}

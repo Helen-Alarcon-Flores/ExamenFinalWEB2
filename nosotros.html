@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros | BolivIA Rutas</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar-aviso py-1">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>Proyecto turístico nacional · <strong>9 Departamentos de Bolivia</strong></span>
+      <span class="d-none d-md-inline"></span>
+    </div>
+  </div>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-viaje sticky-top">
+      <div class="container">
+        <a class="navbar-brand marca-titulo fw-bold fs-4" href="index.html">BolivIA Rutas</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Departamentos</a></li>
+            <li class="nav-item"><a class="nav-link" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
+              <button type="button" id="btnTema" class="btn btn-sm btn-warning fw-semibold">Modo oscuro</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-portal" style="padding-bottom: 3.5rem;">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-8">
+            <span class="badge text-bg-warning text-dark mb-2">Sobre el proyecto</span>
+            <h1 class="display-5 fw-bold mb-2">Una guía pensada para descubrir la diversidad de Bolivia</h1>
+            <p class="mb-0 text-white-50">Reunimos datos de altitud, clima, regiones y rutas entre los 9 departamentos para facilitar la consulta y comparación antes de viajar.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="catalogo.html" class="btn btn-warning fw-bold px-4 py-2">Explorar departamentos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <!-- Propósito, enfoque y alcance -->
+      <section class="row g-4 mb-5">
+        <div class="col-md-4">
+          <article class="tarjeta-portal p-4 h-100">
+            <span class="badge-oferta mb-2">Propósito</span>
+            <h2 class="h4 fw-bold">Centralizar información útil</h2>
+            <p class="texto-suave mb-0">Facilitar la consulta de los 9 departamentos bolivianos en un portal claro, ordenado y rápido de recorrer en computadora o celular.</p>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="tarjeta-portal p-4 h-100">
+            <span class="badge-oferta mb-2">Enfoque</span>
+            <h2 class="h4 fw-bold">Geografía, clima y traslados</h2>
+            <p class="texto-suave mb-0">Contrastar altitud, temperaturas habituales, zonas naturales y tiempos orientativos de viaje por carretera o vía aérea.</p>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="tarjeta-portal p-4 h-100">
+            <span class="badge-oferta mb-2">Cobertura</span>
+            <h2 class="h4 fw-bold">Todo el territorio nacional</h2>
+            <p class="texto-suave mb-0">Desde el altiplano y los valles interandinos hasta los llanos orientales y la Amazonía, respetando las particularidades de cada departamento.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Historia o contexto + imagen destacada -->
+      <section class="banner-destacado p-4 p-md-5 mb-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <span class="etiqueta-amarilla small mb-2">NUESTRA VISIÓN</span>
+            <h2 class="h2 fw-bold mt-2 mb-3">Conectar paisajes distintos con información práctica</h2>
+            <p class="text-white-50 mb-3">Bolivia ofrece contrastes marcados en pocos kilómetros: cumbres andinas, valles templados, salares, misiones históricas y selva amazónica. Contar con datos claros ayuda a planificar recorridos más informados y responsables.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="recursos.html" class="btn btn-warning fw-bold px-4">Ver recomendaciones</a>
+              <a href="contacto.html" class="btn btn-outline-light fw-semibold px-4">Escríbenos</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <img src="img/nosotros-bolivia.jpg" class="img-fluid rounded-4 w-100 shadow" style="height: 260px; object-fit: cover;" alt="Paisaje representativo de los departamentos de Bolivia">
+          </div>
+        </div>
+      </section>
+
+      <!-- Pilares en formato de tarjetas -->
+      <section class="mb-5">
+        <div class="mb-4">
+          <h2 class="fw-bold mb-1">Pilares del portal</h2>
+          <p class="texto-suave mb-0">Criterios clave que guían el contenido y la organización del sitio.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <div class="tarjeta-portal p-4 h-100">
+              <span class="etiqueta-amarilla small mb-2">01</span>
+              <h3 class="h5 fw-bold mt-2">Claridad</h3>
+              <p class="small texto-suave mb-0">Fichas directas y comparaciones fáciles de leer sin saturar la pantalla.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="tarjeta-portal p-4 h-100">
+              <span class="etiqueta-amarilla small mb-2">02</span>
+              <h3 class="h5 fw-bold mt-2">Realismo</h3>
+              <p class="small texto-suave mb-0">Aclaraciones honestas sobre rutas terrestres, clima y disponibilidad aérea.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="tarjeta-portal p-4 h-100">
+              <span class="etiqueta-amarilla small mb-2">03</span>
+              <h3 class="h5 fw-bold mt-2">Respeto local</h3>
+              <p class="small texto-suave mb-0">Promoción de visitas conscientes hacia el entorno natural y cultural de cada región.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="tarjeta-portal p-4 h-100">
+              <span class="etiqueta-amarilla small mb-2">04</span>
+              <h3 class="h5 fw-bold mt-2">Accesibilidad</h3>
+              <p class="small texto-suave mb-0">Soporte de modo claro y oscuro, diseño adaptable y navegación intuitiva.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Franja inferior -->
+      <section>
+        <div class="franja-app-promo p-4 p-md-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="etiqueta-amarilla small mb-2">SIGUIENTE PASO</span>
+              <h2 class="h3 fw-bold mt-2">Revisa cada departamento a detalle</h2>
+              <p class="text-white-50 mb-0">Filtra por zona geográfica o abre la ficha ampliada de cualquiera de los 9 departamentos.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="catalogo.html" class="btn btn-warning fw-bold px-4 py-2">Ir a Departamentos</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie-portal py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">BolivIA Rutas — Guía Turística por Departamentos de Bolivia</p>
+      <p class="mb-0">La Paz, Bolivia</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

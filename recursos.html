@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recursos y Multimedia | BolivIA Rutas</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar-aviso py-1">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>Guía práctica · <strong>Recorridos, equipaje, traslados y multimedia</strong></span>
+      <span class="d-none d-md-inline">Preparación del viaje</span>
+    </div>
+  </div>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-viaje sticky-top">
+      <div class="container">
+        <a class="navbar-brand marca-titulo fw-bold fs-4" href="index.html">BolivIA Rutas</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Departamentos</a></li>
+            <li class="nav-item"><a class="nav-link active" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
+              <button type="button" id="btnTema" class="btn btn-sm btn-warning fw-semibold">Modo oscuro</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-portal" style="padding-bottom: 3.5rem;">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-8">
+            <span class="badge text-bg-warning text-dark mb-2">Recursos útiles</span>
+            <h1 class="display-5 fw-bold mb-2">Recomendaciones prácticas y material multimedia</h1>
+            <p class="mb-0 text-white-50">Consulta recorridos sugeridos y qué llevar por departamento, revisa dudas frecuentes y explora videos y postales de Bolivia.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="contacto.html" class="btn btn-warning fw-bold px-4 py-2">Enviar una consulta</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <!-- Guía antes de viajar clasificada por departamento -->
+      <section class="mb-5">
+        <div class="mb-3">
+          <span class="badge-oferta mb-2">Guía por departamento</span>
+          <h2 class="fw-bold mb-1">Recorridos recomendados y qué llevar antes de viajar</h2>
+          <p class="texto-suave mb-0">Selecciona un departamento para ver sugerencias de recorrido turístico y elementos importantes que conviene llevar.</p>
+        </div>
+
+        <div class="tarjeta-portal p-3 p-md-4">
+          <div class="d-flex flex-wrap gap-2 pb-3 mb-4 border-bottom" id="selectorGuiaDepto" role="group" aria-label="Seleccionar departamento para guía de viaje">
+            <button type="button" class="btn btn-sm btn-accion-viaje btn-guia-depto active" data-depto="La Paz">La Paz</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary btn-guia-depto" data-depto="Cochabamba">Cochabamba</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary btn-guia-depto" data-depto="Santa Cruz">Santa Cruz</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary btn-guia-depto" data-depto="Oruro">Oruro</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary btn-guia-depto" data-depto="Potosí">Potosí</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary btn-guia-depto" data-depto="Chuquisaca">Chuquisaca</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary btn-guia-depto" data-depto="Tarija">Tarija</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary btn-guia-depto" data-depto="Beni">Beni</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary btn-guia-depto" data-depto="Pando">Pando</button>
+          </div>
+
+          <div id="contenidoGuiaDepto"></div>
+        </div>
+      </section>
+
+      <!-- Acordeón interactivo de preguntas frecuentes -->
+      <section class="mb-5">
+        <div class="mb-3">
+          <span class="badge-oferta mb-2">Preguntas frecuentes</span>
+          <h2 class="fw-bold mb-1">Dudas comunes al planificar rutas</h2>
+          <p class="texto-suave mb-0">Haz clic en cada pregunta para desplegar las recomendaciones generales.</p>
+        </div>
+
+        <div class="accordion" id="acordeonViaje">
+          <div class="accordion-item tarjeta-superficie mb-2 overflow-hidden">
+            <h3 class="accordion-header" id="encabezadoUno">
+              <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#colapsoUno" aria-expanded="true" aria-controls="colapsoUno">
+                ¿Cómo aclimatarse mejor al viajar a zonas de altitud?
+              </button>
+            </h3>
+            <div id="colapsoUno" class="accordion-collapse collapse show" aria-labelledby="encabezadoUno" data-bs-parent="#acordeonViaje">
+              <div class="accordion-body texto-suave">
+                Conviene mantenerse bien hidratado, descansar de forma adecuada, evitar esfuerzos físicos bruscos o comidas muy pesadas en las primeras horas y distribuir las actividades de mayor exigencia en días posteriores.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item tarjeta-superficie mb-2 overflow-hidden">
+            <h3 class="accordion-header" id="encabezadoDos">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#colapsoDos" aria-expanded="false" aria-controls="colapsoDos">
+                ¿Por qué conviene revisar tiempos y medios de transporte antes de salir?
+              </button>
+            </h3>
+            <div id="colapsoDos" class="accordion-collapse collapse" aria-labelledby="encabezadoDos" data-bs-parent="#acordeonViaje">
+              <div class="accordion-body texto-suave">
+                Los recorridos entre departamentos varían según distancia, relieve, clima y disponibilidad de vuelos o rutas terrestres. Verificar estas opciones ayuda a organizar conexiones realistas y evitar contratiempos.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item tarjeta-superficie overflow-hidden">
+            <h3 class="accordion-header" id="encabezadoTres">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#colapsoTres" aria-expanded="false" aria-controls="colapsoTres">
+                ¿Qué buenas prácticas aplicar durante recorridos y festividades?
+              </button>
+            </h3>
+            <div id="colapsoTres" class="accordion-collapse collapse" aria-labelledby="encabezadoTres" data-bs-parent="#acordeonViaje">
+              <div class="accordion-body texto-suave">
+                Respeta las normas de parques y áreas protegidas, mantén limpios los espacios naturales y urbanos, consulta antes de tomar fotografías cercanas y apoya a guías y servicios locales formalizados.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tarjeta-portal p-4 p-md-5 mb-5" id="seccionChecklist">
+  <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-3">
+    <div>
+      <span class="badge-oferta mb-2">Herramienta interactiva</span>
+      <h2 class="h3 fw-bold mb-1">Checklist de equipaje por región</h2>
+      <p class="small texto-suave mb-0">Marca los artículos que ya tienes listos en tu mochila. Tu progreso se guarda automáticamente.</p>
+    </div>
+    <button type="button" id="btnReiniciarChecklist" class="btn btn-outline-secondary btn-sm">
+      Reiniciar lista
+    </button>
+  </div>
+
+  <!-- Barra de progreso -->
+  <div class="mb-4">
+    <div class="d-flex justify-content-between small fw-semibold mb-1">
+      <span>Progreso del equipaje</span>
+      <span id="textoProgresoChecklist">0 de 12 listos (0%)</span>
+    </div>
+    <div class="progress" style="height: 10px;" role="progressbar" aria-label="Progreso del checklist" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+      <div id="barraProgresoChecklist" class="progress-bar bg-warning" style="width: 0%;"></div>
+    </div>
+  </div>
+
+  <!-- Columnas por tipo de destino -->
+  <div class="row g-4">
+    <!-- Documentos y básicos -->
+    <div class="col-md-4">
+      <div class="p-3 rounded border h-100">
+        <h3 class="h6 fw-bold mb-3">Esenciales para todo viaje</h3>
+        <div class="vstack gap-2">
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-doc">
+            <label class="form-check-label small" for="item-doc">Cédula de identidad o pasaporte vigente</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-efectivo">
+            <label class="form-check-label small" for="item-efectivo">Efectivo en bolivianos (billetes de corte bajo)</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-botiquin">
+            <label class="form-check-label small" for="item-botiquin">Botiquín personal y analgésicos básicos</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-bateria">
+            <label class="form-check-label small" for="item-bateria">Cargador portátil (power bank) y cables</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Altiplano y Cordillera -->
+    <div class="col-md-4">
+      <div class="p-3 rounded border h-100">
+        <h3 class="h6 fw-bold mb-3">Altiplano (La Paz, Oruro, Potosí)</h3>
+        <div class="vstack gap-2">
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-abrigo">
+            <label class="form-check-label small" for="item-abrigo">Ropa térmica en capas y chaqueta cortaviento</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-solar">
+            <label class="form-check-label small" for="item-solar">Bloqueador solar FPS 50+ y bálsamo labial</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-lentes">
+            <label class="form-check-label small" for="item-lentes">Gafas con filtro UV (indispensables en salares)</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-agua">
+            <label class="form-check-label small" for="item-agua">Botella reutilizable para hidratación en altura</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Valles, Yungas y Amazonía -->
+    <div class="col-md-4">
+      <div class="p-3 rounded border h-100">
+        <h3 class="h6 fw-bold mb-3">Valles, Yungas y Amazonía</h3>
+        <div class="vstack gap-2">
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-repelente">
+            <label class="form-check-label small" for="item-repelente">Repelente de insectos de larga duración</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-ligera">
+            <label class="form-check-label small" for="item-ligera">Ropa fresca transpirable y manga larga ligera</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-impermeable">
+            <label class="form-check-label small" for="item-impermeable">Poncho o chaqueta impermeable para lluvias</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input check-equipaje" type="checkbox" id="item-calzado">
+            <label class="form-check-label small" for="item-calzado">Calzado cómodo con buena tracción para senderos</label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>s
+      
+
+      <!-- Galería visual con tarjetas -->
+      <section class="mb-5">
+        <div class="mb-4">
+          <h2 class="fw-bold mb-1">Galería de regiones</h2>
+          <p class="texto-suave mb-0">Imágenes locales alojadas en <code>img/</code> para ilustrar los distintos entornos del país.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <article class="tarjeta-portal h-100 overflow-hidden">
+              <img src="img/altiplano1.webp" class="w-100" style="height: 175px; object-fit: cover;" alt="Montañas y cielo del altiplano">
+              <div class="p-3">
+                <span class="badge-oferta mb-1">Altiplano</span>
+                <h3 class="h6 fw-bold mb-0">Cumbres y altura</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <article class="tarjeta-portal h-100 overflow-hidden">
+              <img src="img/vegetacion.jpg" class="w-100" style="height: 175px; object-fit: cover;" alt="Paisaje de valle y vegetación">
+              <div class="p-3">
+                <span class="badge-oferta mb-1">Valles</span>
+                <h3 class="h6 fw-bold mb-0">Laderas y caminos</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <article class="tarjeta-portal h-100 overflow-hidden">
+              <img src="img/selva.jpg" class="w-100" style="height: 175px; object-fit: cover;" alt="Río y selva en las tierras bajas">
+              <div class="p-3">
+                <span class="badge-oferta mb-1">Amazonía</span>
+                <h3 class="h6 fw-bold mb-0">Ríos y bosque tropical</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <article class="tarjeta-portal h-100 overflow-hidden">
+              <img src="img/plazas.jpg" class="w-100" style="height: 175px; object-fit: cover;" alt="Arquitectura y plazas históricas">
+              <div class="p-3">
+                <span class="badge-oferta mb-1">Patrimonio</span>
+                <h3 class="h6 fw-bold mb-0">Plazas y cultura</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Franja inferior -->
+      <section>
+        <div class="franja-app-promo p-4 p-md-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="etiqueta-amarilla small mb-2">¿TIENES ALGUNA DUDA ADICIONAL?</span>
+              <h2 class="h3 fw-bold mt-2">Escríbenos desde la sección de contacto</h2>
+              <p class="text-white-50 mb-0">Envía tus consultas o sugerencias sobre los departamentos, lugares turísticos o festividades.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="contacto.html" class="btn btn-warning fw-bold px-4 py-2">Ir a Contacto</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie-portal py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">BolivIA Rutas — Guía Turística por Departamentos de Bolivia</p>
+      <p class="mb-0">La Paz, Bolivia</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Departamentos | BolivIA Rutas</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar-aviso py-1">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>Catálogo regional · <strong>9 Departamentos de Bolivia</strong></span>
+      <span class="d-none d-md-inline">Lugares turísticos y festividades</span>
+    </div>
+  </div>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-viaje sticky-top">
+      <div class="container">
+        <a class="navbar-brand marca-titulo fw-bold fs-4" href="index.html">BolivIA Rutas</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link active" href="catalogo.html">Departamentos</a></li>
+            <li class="nav-item"><a class="nav-link" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
+              <button type="button" id="btnTema" class="btn btn-sm btn-warning fw-semibold">Modo oscuro</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-portal" style="padding-bottom: 3.5rem;">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-8">
+            <span class="badge text-bg-warning text-dark mb-2">Exploración regional</span>
+            <h1 class="display-5 fw-bold mb-2">Los 9 departamentos de Bolivia</h1>
+            <p class="mb-0 text-white-50">Filtra por región geográfica o busca por nombre para descubrir sus principales atractivos y festividades.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="recursos.html" class="btn btn-warning fw-bold px-4 py-2">Ver Guía de Viaje</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <!-- Barra de filtros y búsqueda -->
+      <section class="tarjeta-portal p-3 p-md-4 mb-4">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-7">
+            <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filtrar departamentos por zona">
+              <button type="button" class="btn btn-sm btn-accion-viaje btn-filtro-zona active" data-zona="todos">Todos (9)</button>
+              <button type="button" class="btn btn-sm btn-outline-secondary btn-filtro-zona" data-zona="altiplano">Altiplano</button>
+              <button type="button" class="btn btn-sm btn-outline-secondary btn-filtro-zona" data-zona="valles">Valles</button>
+              <button type="button" class="btn btn-sm btn-outline-secondary btn-filtro-zona" data-zona="llanos">Llanos y Amazonía</button>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <label for="buscadorCatalogo" class="visually-hidden">Buscar departamento</label>
+            <input type="search" id="buscadorCatalogo" class="form-control" placeholder="Buscar departamento, ciudad o atractivo...">
+          </div>
+        </div>
+      </section>
+
+      <!-- Tarjetas de los 9 departamentos -->
+      <section class="mb-5">
+        <div class="row g-4" id="gridDepartamentos">
+          <!-- La Paz -->
+          <div class="col-md-6 col-lg-4 tarjeta-depto-item" data-zona="altiplano" data-nombre="la paz titicaca isla del sol valle de la luna yungas coroico gran poder">
+            <article class="tarjeta-portal h-100 d-flex flex-column overflow-hidden">
+              <img src="img/LP.jpg" class="w-100" style="height: 190px; object-fit: cover;" alt="Paisaje andino de La Paz">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-oferta">Altiplano y Yungas</span>
+                  <span class="small texto-suave">Capital: La Paz</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">La Paz</h2>
+                <p class="small texto-suave mb-3">Contrastes entre la cordillera, el Lago Titicaca, la red de teleféricos y los valles subtropicales de los Yungas.</p>
+                <button type="button" class="btn btn-accion-viaje btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#modalDepartamento" data-depto="La Paz">
+                  Ver lugares y festividades
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Cochabamba -->
+          <div class="col-md-6 col-lg-4 tarjeta-depto-item" data-zona="valles" data-nombre="cochabamba cristo de la concordia incallajta tunari urkupina valluno">
+            <article class="tarjeta-portal h-100 d-flex flex-column overflow-hidden">
+              <img src="img/CBBA1.jpg" class="w-100" style="height: 190px; object-fit: cover;" alt="Valles de Cochabamba">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-oferta">Valles y Trópico</span>
+                  <span class="small texto-suave">Capital: Cochabamba</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Cochabamba</h2>
+                <p class="small texto-suave mb-3">Corazón geográfico del país con clima templado, riqueza gastronómica, sitios arqueológicos y rutas hacia el Trópico.</p>
+                <button type="button" class="btn btn-accion-viaje btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#modalDepartamento" data-depto="Cochabamba">
+                  Ver lugares y festividades
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Santa Cruz -->
+          <div class="col-md-6 col-lg-4 tarjeta-depto-item" data-zona="llanos" data-nombre="santa cruz chiquitania misiones samaipata amboro carnaval">
+            <article class="tarjeta-portal h-100 d-flex flex-column overflow-hidden">
+              <img src="img/SC1.jpg" class="w-100" style="height: 190px; object-fit: cover;" alt="Naturaleza y patrimonio en Santa Cruz">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-oferta">Llanos y Chiquitanía</span>
+                  <span class="small texto-suave">Capital: Santa Cruz de la Sierra</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Santa Cruz</h2>
+                <p class="small texto-suave mb-3">El departamento más extenso de Bolivia, con templos misionales barrocos, parques naturales y valles cercanos.</p>
+                <button type="button" class="btn btn-accion-viaje btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#modalDepartamento" data-depto="Santa Cruz">
+                  Ver lugares y festividades
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Oruro -->
+          <div class="col-md-6 col-lg-4 tarjeta-depto-item" data-zona="altiplano" data-nombre="oruro sajama socavon carnaval diablada anata andino">
+            <article class="tarjeta-portal h-100 d-flex flex-column overflow-hidden">
+              <img src="img/OR1.webp" class="w-100" style="height: 190px; object-fit: cover;" alt="Altiplano de Oruro">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-oferta">Altiplano Central</span>
+                  <span class="small texto-suave">Capital: Oruro</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Oruro</h2>
+                <p class="small texto-suave mb-3">Capital del folclore boliviano y hogar del Parque Nacional Sajama, aguas termales y paisajes volcánicos.</p>
+                <button type="button" class="btn btn-accion-viaje btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#modalDepartamento" data-depto="Oruro">
+                  Ver lugares y festividades
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Potosí -->
+          <div class="col-md-6 col-lg-4 tarjeta-depto-item" data-zona="altiplano" data-nombre="potosi salar de uyuni casa de la moneda cerro rico eduardo avaroa chutillos">
+            <article class="tarjeta-portal h-100 d-flex flex-column overflow-hidden">
+              <img src="img/PT1.jpg" class="w-100" style="height: 190px; object-fit: cover;" alt="Patrimonio y paisajes de Potosí">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-oferta">Altiplano Sur y Salares</span>
+                  <span class="small texto-suave">Capital: Potosí</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Potosí</h2>
+                <p class="small texto-suave mb-3">Patrimonio histórico virreinal junto al Cerro Rico y maravillas naturales como el Salar de Uyuni y lagunas altoandinas.</p>
+                <button type="button" class="btn btn-accion-viaje btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#modalDepartamento" data-depto="Potosí">
+                  Ver lugares y festividades
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Chuquisaca -->
+          <div class="col-md-6 col-lg-4 tarjeta-depto-item" data-zona="valles" data-nombre="chuquisaca sucre casa de la libertad cal orcko tarabuco pujllay">
+            <article class="tarjeta-portal h-100 d-flex flex-column overflow-hidden">
+              <img src="img/CH1.png" class="w-100" style="height: 190px; object-fit: cover;" alt="Arquitectura histórica en Sucre, Chuquisaca">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-oferta">Valles y Patrimonio</span>
+                  <span class="small texto-suave">Capital: Sucre</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Chuquisaca</h2>
+                <p class="small texto-suave mb-3">Arquitectura colonial y republicana en Sucre, huellas paleontológicas y tradiciones textiles en Tarabuco.</p>
+                <button type="button" class="btn btn-accion-viaje btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#modalDepartamento" data-depto="Chuquisaca">
+                  Ver lugares y festividades
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tarija -->
+          <div class="col-md-6 col-lg-4 tarjeta-depto-item" data-zona="valles" data-nombre="tarija vino singani valle de la concepcion san jacinto san roque vendimia">
+            <article class="tarjeta-portal h-100 d-flex flex-column overflow-hidden">
+              <img src="img/TR1.jpg" class="w-100" style="height: 190px; object-fit: cover;" alt="Valles vitivinícolas de Tarija">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-oferta">Valles del Sur</span>
+                  <span class="small texto-suave">Capital: Tarija</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Tarija</h2>
+                <p class="small texto-suave mb-3">Reconocido por sus bodegas de vinos y singanis de altura, paisajes de valle, cascadas y música chapaca.</p>
+                <button type="button" class="btn btn-accion-viaje btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#modalDepartamento" data-depto="Tarija">
+                  Ver lugares y festividades
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Beni -->
+          <div class="col-md-6 col-lg-4 tarjeta-depto-item" data-zona="llanos" data-nombre="beni trinidad rurrenabaque pampas yacuma san ignacio moxos ichapekene">
+            <article class="tarjeta-portal h-100 d-flex flex-column overflow-hidden">
+              <img src="img/BN1.jpg" class="w-100" style="height: 190px; object-fit: cover;" alt="Ríos y sabanas del Beni">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-oferta">Sabanas y Amazonía</span>
+                  <span class="small texto-suave">Capital: Trinidad</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Beni</h2>
+                <p class="small texto-suave mb-3">Grandes ríos, avistamiento de fauna en las pampas y herencia cultural viva de las misiones de Moxos.</p>
+                <button type="button" class="btn btn-accion-viaje btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#modalDepartamento" data-depto="Beni">
+                  Ver lugares y festividades
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Pando -->
+          <div class="col-md-6 col-lg-4 tarjeta-depto-item" data-zona="llanos" data-nombre="pando cobija manuripi rio acre lago bay castana amazonia">
+            <article class="tarjeta-portal h-100 d-flex flex-column overflow-hidden">
+              <img src="img/PD1.jpg" class="w-100" style="height: 190px; object-fit: cover;" alt="Bosque amazónico en Pando">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-oferta">Amazonía Norte</span>
+                  <span class="small texto-suave">Capital: Cobija</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Pando</h2>
+                <p class="small texto-suave mb-3">Bosque húmedo amazónico, ríos fronterizos, biodiversidad tropical y cultura vinculada a la recolección de castaña.</p>
+                <button type="button" class="btn btn-accion-viaje btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#modalDepartamento" data-depto="Pando">
+                  Ver lugares y festividades
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="mensajeSinResultados" class="alert alert-warning mt-4 d-none" role="status">
+          No se encontraron departamentos que coincidan con tu búsqueda o filtro seleccionado.
+        </div>
+      </section>
+
+      <!-- Franja inferior -->
+      <section>
+        <div class="franja-app-promo p-4 p-md-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="etiqueta-amarilla small mb-2">ANTES DE VIAJAR</span>
+              <h2 class="h3 fw-bold mt-2">Revisa qué llevar y recorridos sugeridos</h2>
+              <p class="text-white-50 mb-0">Consulta recomendaciones de equipaje, aclimatación y multimedia para cada departamento en nuestra sección de Recursos.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="recursos.html" class="btn btn-warning fw-bold px-4 py-2">Ir a Recursos</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Modal interactivo por departamento con carrusel de fotos -->
+  <div class="modal fade" id="modalDepartamento" tabindex="-1" aria-labelledby="tituloModalDepto" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content tarjeta-portal border-0">
+        <div class="modal-header border-bottom">
+          <div>
+            <span class="badge-oferta mb-1" id="modalZonaBadge">Región</span>
+            <h2 class="modal-title h4 fw-bold mb-0" id="tituloModalDepto">Departamento</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+
+        <div class="modal-body p-4">
+          <p class="texto-suave mb-3" id="modalResumenGeneral"></p>
+
+          <ul class="nav nav-pills mb-3 gap-2" id="tabsModalDepto" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active fw-semibold" id="tab-lugares" data-bs-toggle="pill" data-bs-target="#panel-lugares" type="button" role="tab" aria-controls="panel-lugares" aria-selected="true">
+                Lugares turísticos a fondo
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link fw-semibold" id="tab-festividades" data-bs-toggle="pill" data-bs-target="#panel-festividades" type="button" role="tab" aria-controls="panel-festividades" aria-selected="false">
+                Festividades destacadas
+              </button>
+            </li>
+          </ul>
+
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="panel-lugares" role="tabpanel" aria-labelledby="tab-lugares">
+              <div id="carruselLugaresContainer" class="mb-3"></div>
+              <div id="listaLugaresModal" class="vstack gap-2"></div>
+            </div>
+
+            <div class="tab-pane fade" id="panel-festividades" role="tabpanel" aria-labelledby="tab-festividades">
+              <div id="carruselFestividadesContainer" class="mb-3"></div>
+              <div id="listaFestividadesModal" class="vstack gap-2"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer border-top">
+          <a href="recursos.html" class="btn btn-outline-secondary btn-sm">Ver guía de equipaje</a>
+          <button type="button" class="btn btn-accion-viaje btn-sm" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="pie-portal py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">BolivIA Rutas — Guía Turística por Departamentos de Bolivia</p>
+      <p class="mb-0">La Paz, Bolivia</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
